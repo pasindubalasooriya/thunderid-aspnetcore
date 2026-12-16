@@ -1,5 +1,7 @@
 # ThunderID for ASP.NET Core
 
+### Demo Video: https://youtu.be/b-5aoKk2iO8?si=nf90HKBJ_BOGLfVw
+
 Sign users in to ASP.NET Core apps with [ThunderID](https://github.com/thunder-id/thunderid), the
 open-source IAM stack, keep their tokens fresh, sign them out at ThunderID too, and log them out
 when their ThunderID session ends.
